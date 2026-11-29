@@ -2,7 +2,7 @@
 
 This document provides the answers for Google Play Console's **Data Safety** form, required for all apps published on the Play Store. It is published here for transparency so that users can independently verify the claims made in our Play Store listing.
 
-**Last Updated:** October 1, 2026
+**Last Updated:** November 29, 2026
 
 ---
 
@@ -113,7 +113,7 @@ In-app account deletion: Settings → **Delete account & data** (erases all loca
 
 ## Contact for Data Safety Questions
 
-**Email:** theaighth@gmail.com
+**Email:** an@theaighth.com
 
 ---
 

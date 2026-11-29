@@ -1,6 +1,6 @@
 # Security Policy — Nishkam App
 
-**Last Updated:** October 1, 2026
+**Last Updated:** November 29, 2026
 
 ---
 
@@ -24,7 +24,7 @@ We take security seriously. If you discover a security vulnerability in the Nish
 
 Please report security vulnerabilities via **private email**:
 
-**Email:** theaighth@gmail.com
+**Email:** an@theaighth.com
 **Subject line:** `[SECURITY] <brief description>`
 
 ### What to Include
@@ -92,7 +92,7 @@ We follow a **coordinated disclosure** model:
 
 ## Contact
 
-**Security reports:** theaighth@gmail.com (use subject line `[SECURITY]`)
+**Security reports:** an@theaighth.com (use subject line `[SECURITY]`)
 **General issues:** [github.com/itsaakashn/NishkamApp/issues](https://github.com/itsaakashn/NishkamApp/issues)
 
 Thank you for helping keep Nishkam users safe.

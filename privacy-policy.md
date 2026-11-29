@@ -1,9 +1,9 @@
 # Privacy Policy — Nishkam App
 
 **Effective Date:** June 11, 2025
-**Last Updated:** October 1, 2026
+**Last Updated:** November 29, 2026
 **App Package:** `com.nishkam.app`
-**Developer:** The Aighth (theaighth@gmail.com)
+**Developer:** The Aighth (an@theaighth.com)
 
 ---
 
@@ -142,7 +142,7 @@ All data described in Section 3.3 is stored exclusively on your device and is ke
 You can delete your Nishkam account and all associated data at any time:
 
 1. **In the App (instant):** Settings → **Delete account & data** → **Delete**. This permanently erases everything listed in Section 3.3, cancels your daily reminder, and revokes Nishkam's access to your Google account.
-2. **Without the App:** email **theaighth@gmail.com** with the subject "Nishkam account deletion" from the Google account you signed in with. We will reply within 7 days. You can also revoke Nishkam's access yourself at [myaccount.google.com/connections](https://myaccount.google.com/connections).
+2. **Without the App:** email **an@theaighth.com** with the subject "Nishkam account deletion" from the Google account you signed in with. We will reply within 7 days. You can also revoke Nishkam's access yourself at [myaccount.google.com/connections](https://myaccount.google.com/connections).
 
 Nothing is retained after deletion, and there is no retention period. Your Google account itself is not affected. Step-by-step instructions: [https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md](https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md).
 
@@ -208,7 +208,7 @@ We recommend reviewing this policy whenever you update the App.
 
 If you have questions, concerns, or requests regarding this Privacy Policy, please contact us:
 
-**Email:** theaighth@gmail.com
+**Email:** an@theaighth.com
 **GitHub Issues:** [github.com/itsaakashn/NishkamApp/issues](https://github.com/itsaakashn/NishkamApp/issues)
 
 We aim to respond to all privacy-related inquiries within **30 days**.

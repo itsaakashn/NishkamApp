@@ -3,7 +3,7 @@
 This repository contains the official legal policy documents for the **Nishkam** Android app.
 
 **App Package:** `com.nishkam.app`  
-**Developer:** Nishkam App (theaighth@gmail.com)
+**Developer:** Nishkam App (an@theaighth.com)
 
 ---
 

@@ -1,7 +1,7 @@
 # Privacy Policy — Nishkam App
 
 **Effective Date:** June 11, 2025
-**Last Updated:** November 29, 2026
+**Last Updated:** December 22, 2026
 **App Package:** `com.nishkam.app`
 **Developer:** The Aighth (an@theaighth.com)
 
@@ -69,9 +69,13 @@ Beyond your Google account sign-in above, Nishkam stores the following data **ex
 | Bookmarked verses | Stores your saved verse library |
 | Reading streak and last-opened date | Shows your daily reading streak |
 | "Carry This" commitments | Remembers the verse you chose to carry into your day |
-| Poster font preference | Remembers your chosen font for the shareable verse poster |
-| Notification time preference | Schedules your daily verse reminder |
+| Reading font preference | Remembers your chosen font for each verse's reflection and the shareable verse poster |
+| App theme (N or A) | Remembers which of the App's two designs you chose |
+| Notification time preference and reminder text | Schedules your daily reminder, which quotes the verse you are on |
+| Rooted-phone notice shown | Makes sure that notice (see Section 10) appears only once |
 | Login state | Determines whether onboarding has been completed |
+
+Your display name and date of birth are additionally encrypted (AES-256-GCM) with a key that Android's Keystore creates and holds on your phone. On the few phones where the Keystore does not work, they are kept in the same private storage without this extra layer.
 
 **None of this data is transmitted to us, our servers, or any third party.**
 
@@ -179,7 +183,8 @@ We employ the following technical safeguards:
 
 - All app content is AES-256 encrypted at rest within the App bundle.
 - Local preferences are stored in Android's private app data directory, inaccessible to other apps on non-rooted devices.
-- The App performs a device integrity check in production builds to detect compromised (rooted) environments where local data could be at greater risk.
+- Your display name and date of birth are encrypted with a key held in Android's Keystore (see Section 3.3).
+- The App checks on your device whether the phone appears to be rooted, because local data could be at greater risk there. If so, it shows a one-time notice; it does not stop you from using the App. The result is not sent anywhere.
 - We do not operate any servers or databases that hold your personal data.
 
 Your data's security on the device depends on your device's security measures. We strongly recommend using a strong screen lock (PIN, pattern, or biometric).

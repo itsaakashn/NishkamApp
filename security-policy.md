@@ -1,6 +1,6 @@
 # Security Policy — Nishkam App
 
-**Last Updated:** November 29, 2026
+**Last Updated:** December 22, 2026
 
 ---
 
@@ -54,6 +54,7 @@ To help us triage and fix the issue as quickly as possible, please include:
 
 - All Bhagavad Gita verse content is encrypted using **AES-256** with **HMAC-SHA256** integrity protection before bundling in the App, and decrypted only on-device.
 - User preferences (name, path, progress, bookmarks) are stored in Android's private app data directory (`SharedPreferences`), which is inaccessible to other apps on non-rooted devices.
+- The reader's display name and date of birth are also encrypted with **AES-256-GCM** under a non-exportable **Android Keystore** key. If a phone's Keystore is unavailable, they fall back to the private storage above.
 
 ### No External Data Transmission
 
@@ -61,9 +62,9 @@ To help us triage and fix the issue as quickly as possible, please include:
 - The only network traffic is the Google Sign-In flow, which runs directly between your device and Google over HTTPS/TLS. Fonts and all verse content are bundled in the App.
 - The App does not use analytics, advertising, or crash-reporting SDKs.
 
-### Production Integrity Check
+### Rooted-Phone Check
 
-- In release builds, the App performs a **device integrity check** to detect rooted/compromised environments. On rooted devices, the App exits in release mode to protect locally stored user data from potential exploitation by other malicious apps.
+- The App checks on-device whether the phone appears to be rooted. If it does, the reader sees a **one-time notice** explaining the risk and can carry on. The check can be wrong, so it never blocks access. Its result is not transmitted.
 
 ### Permissions
 
@@ -75,7 +76,7 @@ To help us triage and fix the issue as quickly as possible, please include:
 
 | Limitation | Notes |
 |-----------|-------|
-| Local data unprotected on rooted devices | The integrity check mitigates this in release mode |
+| Reading progress and settings can be read by other apps on rooted devices | The App says so once; name and date of birth are encrypted separately |
 | No remote wipe | We never hold user data, so deletion happens on-device: Settings → Delete account & data |
 
 ---

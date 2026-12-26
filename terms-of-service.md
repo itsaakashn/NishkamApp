@@ -3,7 +3,7 @@
 **Effective Date:** June 11, 2025
 **Last Updated:** November 29, 2026
 **App Package:** `com.nishkam.app`
-**Developer:** The Aighth (an@theaighth.com)
+**Developer:** The Aighth (hello@theaighth.com)
 
 ---
 
@@ -48,7 +48,7 @@ We are not liable for any loss or damage arising from your failure to maintain a
 
 ### 3.2 Account Termination
 
-You can delete your account at any time from Settings → **Delete account & data**. This permanently erases all data the App stores on your device and revokes Nishkam's access to your Google account. If you no longer have the App, email an@theaighth.com with the subject "Nishkam account deletion". Full instructions: [https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md](https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md). See Section 7 of the Privacy Policy for details.
+You can delete your account at any time from Settings → **Delete account & data**. This permanently erases all data the App stores on your device and revokes Nishkam's access to your Google account. If you no longer have the App, email hello@theaighth.com with the subject "Nishkam account deletion". Full instructions: [https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md](https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md). See Section 7 of the Privacy Policy for details.
 
 ---
 
@@ -189,7 +189,7 @@ Any dispute, controversy, or claim arising out of or relating to these Terms or 
 
 ## 13. Dispute Resolution
 
-Before initiating formal legal proceedings, we encourage you to contact us at **an@theaighth.com** to attempt to resolve any dispute informally. We will make a good-faith effort to resolve disputes within 30 days of receiving notice.
+Before initiating formal legal proceedings, we encourage you to contact us at **hello@theaighth.com** to attempt to resolve any dispute informally. We will make a good-faith effort to resolve disputes within 30 days of receiving notice.
 
 ---
 
@@ -221,7 +221,7 @@ If you do not agree to the revised Terms, you must stop using the App.
 
 For questions regarding these Terms of Service:
 
-**Email:** an@theaighth.com
+**Email:** hello@theaighth.com
 **GitHub Issues:** [github.com/itsaakashn/NishkamApp/issues](https://github.com/itsaakashn/NishkamApp/issues)
 
 We aim to respond to all inquiries within **30 days**.

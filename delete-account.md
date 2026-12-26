@@ -1,7 +1,7 @@
 # Delete Your Nishkam Account and Data
 
 **App:** Nishkam — Bhagavad Gita (`com.nishkam.app`)  
-**Developer:** The Aighth · an@theaighth.com
+**Developer:** The Aighth · hello@theaighth.com
 
 **Last Updated:** November 29, 2026
 
@@ -17,7 +17,7 @@ Your account is deleted immediately.
 
 ## Option 2 — Without the app (by email)
 
-If you no longer have the app installed, email **an@theaighth.com** with the subject **"Nishkam account deletion"** from the Google account you signed in with. We will confirm within 7 days.
+If you no longer have the app installed, email **hello@theaighth.com** with the subject **"Nishkam account deletion"** from the Google account you signed in with. We will confirm within 7 days.
 
 You can also remove Nishkam's access yourself at any time at [myaccount.google.com/connections](https://myaccount.google.com/connections) → Nishkam → **Delete all connections**.
 

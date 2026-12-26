@@ -3,7 +3,7 @@
 **Effective Date:** June 11, 2025
 **Last Updated:** November 29, 2026
 **App Package:** `com.nishkam.app`
-**Developer:** The Aighth (an@theaighth.com)
+**Developer:** The Aighth (hello@theaighth.com)
 
 ---
 
@@ -55,7 +55,7 @@ However, the Bhagavad Gita is a complex Sanskrit text with centuries of scholarl
 - Sanskrit is a highly precise language; some nuances may be lost or simplified in English.
 - Verse numbering may vary slightly across different editions of the Gita.
 
-If you find an error or inaccuracy, please report it to us at **an@theaighth.com** — we take content accuracy seriously.
+If you find an error or inaccuracy, please report it to us at **hello@theaighth.com** — we take content accuracy seriously.
 
 ---
 
@@ -101,7 +101,7 @@ You acknowledge that:
 
 If you have concerns about content accuracy, cultural representation, or believe any content in the App requires correction or is inappropriate, please contact us:
 
-**Email:** an@theaighth.com
+**Email:** hello@theaighth.com
 **GitHub Issues:** [github.com/itsaakashn/NishkamApp/issues](https://github.com/itsaakashn/NishkamApp/issues)
 
 We are committed to continuous improvement and deeply respect the sacred nature of this scripture.

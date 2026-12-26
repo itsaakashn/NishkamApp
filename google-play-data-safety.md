@@ -113,7 +113,7 @@ In-app account deletion: Settings → **Delete account & data** (erases all loca
 
 ## Contact for Data Safety Questions
 
-**Email:** an@theaighth.com
+**Email:** hello@theaighth.com
 
 ---
 

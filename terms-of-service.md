@@ -1,7 +1,7 @@
 # Terms of Service — Nishkam App
 
 **Effective Date:** June 11, 2025
-**Last Updated:** November 29, 2026
+**Last Updated:** December 26, 2026
 **App Package:** `com.nishkam.app`
 **Developer:** The Aighth (hello@theaighth.com)
 
@@ -37,18 +37,20 @@ The App is intended for **personal, non-commercial, educational, inspirational, 
 
 ## 3. User Accounts
 
-### 3.1 Google Sign-In Required
+### 3.1 An account is required
 
-Nishkam requires you to sign in with Google to use the App, implemented directly via Google's own sign-in service (no Firebase Authentication is used). Your progress, preferences, and bookmarks are stored locally on your device, tied to your signed-in session. By signing in with Google, you agree to:
-- Provide accurate information associated with your Google account.
-- Maintain the security of your Google account credentials.
-- Notify us immediately if you suspect unauthorized access.
+To use Nishkam you need an account: either an email address and password (the address must be confirmed), or Sign in with Google. Accounts are handled by Firebase Authentication, a Google service. Your progress, preferences and bookmarks stay on your device. You agree to:
+- Use an email address that is yours.
+- Keep your password and Google account secure.
+- Tell us at hello@theaighth.com if you suspect someone else is using your account.
 
-We are not liable for any loss or damage arising from your failure to maintain account security.
+We are not liable for loss arising from your failure to keep your sign-in details secure.
 
-### 3.2 Account Termination
+### 3.2 Ending an account
 
-You can delete your account at any time from Settings → **Delete account & data**. This permanently erases all data the App stores on your device and revokes Nishkam's access to your Google account. If you no longer have the App, email hello@theaighth.com with the subject "Nishkam account deletion". Full instructions: [https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md](https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md). See Section 7 of the Privacy Policy for details.
+You can delete your account at any time from Settings → **Delete account & data**. This deletes the account and erases its data on that device. If you no longer have the App, email hello@theaighth.com from your account's email address with the subject "Nishkam account deletion". Full instructions: [https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md](https://github.com/itsaakashn/NishkamApp/blob/main/delete-account.md). See Section 7 of the Privacy Policy.
+
+We may switch off or delete an account that is used to abuse, disrupt or attack the App or its sign-in service, or that breaks these Terms.
 
 ---
 
@@ -175,7 +177,7 @@ We shall not be liable to you or any third party for any modification, suspensio
 
 ## 11. Third-Party Links and Services
 
-The App may contain links to third-party websites or services (e.g., our GitHub repository, Play Store listing) and integrates Google Sign-In as described in Section 3.1. These are provided for convenience only. We do not endorse, control, or assume responsibility for the content or practices of any third-party sites or services. Your use of any linked third-party site or service is subject to that site's own terms and privacy policy.
+The App may contain links to third-party websites or services (e.g., our GitHub repository, Play Store listing) and integrates Google Sign-In and Firebase Authentication as described in Section 3.1. These are provided for convenience only. We do not endorse, control, or assume responsibility for the content or practices of any third-party sites or services. Your use of any linked third-party site or service is subject to that site's own terms and privacy policy.
 
 ---
 
